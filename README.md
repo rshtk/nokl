@@ -1,3 +1,3 @@
 # VERIFY LIKEE
 ### NOKL
-[ИНСТРУКЦИЯ](https://rshtk.github.io/nokl/)
+# [ВРЕМЕННАЯ АКТИВАЦИЯ ГАЛОЧКИ](https://rshtk.github.io/nokl/)
